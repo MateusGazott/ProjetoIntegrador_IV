@@ -6,7 +6,7 @@ Sistema inteligente para detecção precoce de risco de insolvência e falência
 
 ## 👥 Divisão de Responsabilidades e Entregas dos Integrantes
 
-### 🔹 Integrante 1 — Treinamento do Modelo Tabular 
+### 🔹 Integrante 1 — Treinamento do Modelo Tabular (Mateus)
 - **Localização:** `01_Treinamento_Modelo_Tabular/`
 - **Atividades:**
   - Carregamento e consolidação dos dados de 1 a 5 anos (43.405 registros).
@@ -104,7 +104,7 @@ python executar_todos_os_testes.py
 ## 📁 Estrutura de Pastas do Repositório
 
 ```
-├── 01_Treinamento_Modelo_Tabular/        # Integrante 1 (ML)
+├── 01_Treinamento_Modelo_Tabular/        # Integrante 1 (Mateus - ML)
 │   ├── dados/                           # Arquivos 1year.csv a 5year.csv
 │   ├── treinar_modelos.py               # Pipeline completo de treino e comparação
 │   ├── Treinamento_e_Comparacao_Modelos.ipynb # Notebook executado com gráficos
