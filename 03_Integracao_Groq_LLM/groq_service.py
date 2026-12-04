@@ -21,8 +21,10 @@ import sys
 from typing import Any, Dict, List, Optional
 
 # Modelo padrão de alto desempenho na Groq
-MODELO_GROQ_PADRAO = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
-MODELO_GROQ_RAPIDO = "llama-3.1-8b-instant"
+
+MODELO_GROQ_PADRAO = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
+MODELO_GROQ_RAPIDO = "openai/gpt-oss-20b"
+
 
 # Prompt de Sistema do Especialista Financeiro
 SYSTEM_PROMPT = """Você é o FinGuard AI, um consultor sênior em diagnóstico de risco financeiro e recuperação de empresas, especializado em auxiliar gestores de pequenas e médias empresas (PMEs).
